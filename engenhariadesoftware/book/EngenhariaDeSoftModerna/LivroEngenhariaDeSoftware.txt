@@ -525,3 +525,42 @@ Cap 5 - Padrões de Projeto
 		Tipos:
 			Máquina de Estados Implícita (em código procedural) 
 			Máquina de Estados Declarativa (com mapa fixo de transições).
+
+	- Decorator
+
+		Em vez de usar herança, usa-se composição para adicionar tais funcionalidades dinamicamente nas classes base. Portanto, Decorador é um exemplo de aplicação do princípio de projeto Prefira Composição a Herança, que estudamos no capítulo anterior.
+
+		O café continua sendo o mesmo, mas você vai adicionando funcionalidades a ele sem precisar modificar o café original.
+
+		O Decorator faz algo parecido no código: adiciona comportamentos a um objeto sem alterar sua implementação original.
+
+	- Strategy
+
+		O Strategy permite que você tenha diferentes implementações de uma mesma operação e escolha qual delas utilizar em tempo de execução.
+
+		Você define várias estratégias para realizar uma tarefa, e escolhe qual estratégia será utilizada sem precisar modificar a classe principal.
+
+		No nosso exemplo, todas as formas de pagamento têm o mesmo objetivo: realizar um pagamento.
+
+		Mas cada uma executa essa tarefa de maneira diferente.
+
+	- Observer
+
+		O Observer é um padrão comportamental no qual um objeto (Subject) notifica automaticamente outros objetos (Observers) quando determinado evento ou mudança acontece.
+
+	- Template Method
+
+		- O padrão Template Method (Método Template) é muito interessante porque trabalha com uma ideia simples: definir um fluxo padrão de execução, permitindo que algumas etapas sejam personalizadas pelas classes que herdam esse fluxo.
+
+		A ideia é criar uma classe base que define o fluxo principal, enquanto as classes filhas implementam ou personalizam determinadas etapas.
+
+		Fluxos parecidos/iguais para diferentes entidades
+
+	- Visitor
+
+		O padrão Visitor (Visitante) é um padrão de projeto comportamental utilizado quando você precisa adicionar novas operações a diferentes tipos de objetos sem precisar modificar as classes desses objetos.
+
+	- Trade off de padrões de projeto
+
+
+		- O maior risco de padrões de projetos é a sua super-aplicação (over-application). Nem todo problema precisa ser resolvido por meio dos padrões de projeto; por isso, não tente forçar um problema a caber em um padrão de projeto quando uma abordagem tradicional funcionar melhor. O uso de padrões de projeto não necessariamente melhora o projeto de um sistema de software; isso só acontece se esse uso for justificado. Assim como ocorre com outros conceitos, a noção de que padrões de projetos são uma boa coisa não significa que quanto mais padrões de projeto usarmos, melhor será nosso sistema

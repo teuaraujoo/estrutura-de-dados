@@ -230,3 +230,32 @@ DDD - Domain Driven Design
     13. Agregados
 
         -  É um conjunto de objetos de domínio (entidades e objetos de valor) que são tratados como uma única unidade.
+
+
+### Call Stack x Heap (https://chatgpt.com/share/6b14c654-55d8-83ea-a5a0-f8a16d531536)
+
+ - O sistema operacional cria um processo (Process) para executar sua aplicação.
+ - Esse processo recebe recursos do sistema operacional, incluindo:
+        - Um espaço de memória virtual.
+        - Um ou mais fluxos de execução (threads).
+        - Acesso a recursos do sistema operacional.
+        - Arquivos, conexões e outros recursos necessários.
+
+- Stack -> Armazena os frames das funções em execução, variáveis locais e informações necessárias para retornar de uma função.
+- Heap -> Região utilizada para armazenar objetos e estruturas de dados alocados dinamicamente.  
+        -> Região de memória utilizada para armazenar objetos e estruturas alocadas dinamicamente.
+
+- A Call Stack (pilha de chamadas) -> é uma estrutura de dados que organiza as funções que estão sendo executadas. Cada chamada cria um Stack Frame (quadro de pilha).
+- Frame guarda informações como:
+    - Parâmetros recebidos pela função.
+    - Variáveis locais e seus valores ou referências.
+    - Informações necessárias para continuar a execução depois que a função terminar.
+
+Thread (Linha de execução) -> é um fluxo de execução dentro de um processo.
+
+    Pense assim:
+        - Processo: é a aplicação em execução.
+        - Thread: é um fluxo que executa instruções dessa aplicação.
+    
+    - As threads do mesmo processo podem acessar objetos e estruturas de memória compartilhados.
+    - Cada thread possui sua própria Call Stack, mas as threads de um mesmo processo normalmente compartilham o Heap.
